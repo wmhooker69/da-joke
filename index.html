@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dad Joke of the Moment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="joke-card" aria-live="polite">
+    <h1 class="joke-card__title">Dad Joke of the Moment</h1>
+    <p id="joke" class="joke-card__text">Loading…</p>
+    <button id="new-joke" class="joke-card__button" type="button">Get another joke</button>
+  </main>
+
+  <section class="joke-card user-section" aria-live="polite">
+    <h2 class="joke-card__title">Random User</h2>
+    <div id="user-card" class="user-card">Loading…</div>
+    <button id="load-user" class="joke-card__button" type="button">Load Another</button>
+  </section>
+
+  <section class="joke-card search-section">
+    <h2 class="joke-card__title">Dad Joke Search</h2>
+    <form id="search-form" class="search-form" novalidate>
+      <label for="search-input" class="visually-hidden">Search word</label>
+      <input id="search-input" class="search-form__input" type="text" placeholder="Try &quot;cat&quot; or &quot;pizza&quot;" autocomplete="off">
+      <button id="search-btn" class="joke-card__button" type="submit">Search</button>
+    </form>
+    <p id="search-status" class="search-status" aria-live="polite"></p>
+    <div id="search-results" class="search-results"></div>
+    <button id="load-more-btn" class="joke-card__button" type="button" hidden>Load More</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
